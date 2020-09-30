@@ -1,0 +1,4 @@
+# Why is this build not in the eyes of other SLRR modding sites? (ex. GOM-Team and VStanced)
+- Unfortunately, due to of the communities being extremely toxic and anti-competitive with those acting like children, we have forwarded the SLRR build onto GitHub and ModdingForDummies. 
+- We also found out we can update the game without uploading a second patch separately. Essentially, you would only need to use the GitHub client and clone the repository in order to play the game, and any updates will be done within the app until we find a way that can update the files via some sort of updater.
+- Any redistributed versions are granted automatic permission due to them being old versions that don't have new features. This GitHub version will have its files updated to a new update.
